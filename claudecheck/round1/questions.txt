@@ -1,0 +1,300 @@
+1 Newest first 5,45,84. Weighted sum with weights 4,2,1? A=233 B=194
+2 Newest first 68,33,75. Weighted sum with weights 4,2,1? A=413 B=455
+3 Newest first 64,86,14. Weighted sum with weights 4,2,1? A=442 B=370
+4 Newest first 56,10,69. Weighted sum with weights 4,2,1? A=372 B=313
+5 Newest first 80,48,88. Weighted sum with weights 4,2,1? A=544 B=504
+6 Newest first 16,10,52. Weighted sum with weights 4,2,1? A=178 B=136
+7 Newest first 53,15,48. Weighted sum with weights 4,2,1? A=290 B=323
+8 Newest first 44,21,69. Weighted sum with weights 4,2,1? A=287 B=335
+9 Newest first 21,89,86. Weighted sum with weights 4,2,1? A=348 B=345
+10 Newest first 88,24,37. Weighted sum with weights 4,2,1? A=450 B=437
+11 Newest first 61,10,62. Weighted sum with weights 4,2,1? A=326 B=378
+12 Newest first 16,77,49. Weighted sum with weights 4,2,1? A=267 B=239
+13 Newest first 63,27,57. Weighted sum with weights 4,2,1? A=363 B=393
+14 Newest first 52,83,33. Weighted sum with weights 4,2,1? A=407 B=357
+15 Newest first 69,78,43. Weighted sum with weights 4,2,1? A=440 B=475
+16 Newest first 86,62,72. Weighted sum with weights 4,2,1? A=540 B=550
+17 Newest first 59,20,41. Weighted sum with weights 4,2,1? A=317 B=338
+18 Newest first 80,49,57. Weighted sum with weights 4,2,1? A=475 B=483
+19 Newest first 61,50,34. Weighted sum with weights 4,2,1? A=362 B=378
+20 Newest first 63,29,19. Weighted sum with weights 4,2,1? A=329 B=319
+21 Newest first 45,20,60. Weighted sum with weights 4,2,1? A=320 B=280
+22 Newest first 32,78,49. Weighted sum with weights 4,2,1? A=304 B=333
+23 Newest first 8,57,84. Weighted sum with weights 4,2,1? A=230 B=257
+24 Newest first 18,8,89. Weighted sum with weights 4,2,1? A=177 B=258
+25 Newest first 80,19,60. Weighted sum with weights 4,2,1? A=459 B=418
+26 Newest first 26,44,75. Weighted sum with weights 4,2,1? A=267 B=298
+27 Newest first 42,49,65. Weighted sum with weights 4,2,1? A=331 B=347
+28 Newest first 42,43,55. Weighted sum with weights 4,2,1? A=321 B=309
+29 Newest first 9,61,14. Weighted sum with weights 4,2,1? A=172 B=125
+30 Newest first 47,58,46. Weighted sum with weights 4,2,1? A=350 B=338
+31 Prediction 112, observed 80. Signed innovation? A=-32 B=32
+32 Prediction 114, observed 113. Signed innovation? A=-1 B=1
+33 Prediction 96, observed 43. Signed innovation? A=53 B=-53
+34 Prediction 177, observed 29. Signed innovation? A=148 B=-148
+35 Prediction 109, observed 21. Signed innovation? A=88 B=-88
+36 Prediction 102, observed 121. Signed innovation? A=19 B=-19
+37 Prediction 156, observed 131. Signed innovation? A=25 B=-25
+38 Prediction 160, observed 147. Signed innovation? A=-13 B=13
+39 Prediction 167, observed 156. Signed innovation? A=11 B=-11
+40 Prediction 38, observed 159. Signed innovation? A=121 B=-121
+41 Prediction 111, observed 32. Signed innovation? A=79 B=-79
+42 Prediction 158, observed 88. Signed innovation? A=-70 B=70
+43 Prediction 165, observed 145. Signed innovation? A=-20 B=20
+44 Prediction 44, observed 38. Signed innovation? A=6 B=-6
+45 Prediction 30, observed 50. Signed innovation? A=-20 B=20
+46 Prediction 170, observed 152. Signed innovation? A=-18 B=18
+47 Prediction 157, observed 112. Signed innovation? A=-45 B=45
+48 Prediction 40, observed 54. Signed innovation? A=-14 B=14
+49 Prediction 156, observed 173. Signed innovation? A=-17 B=17
+50 Prediction 157, observed 166. Signed innovation? A=-9 B=9
+51 Prediction 142, observed 133. Signed innovation? A=-9 B=9
+52 Prediction 19, observed 76. Signed innovation? A=-57 B=57
+53 Prediction 97, observed 176. Signed innovation? A=-79 B=79
+54 Prediction 139, observed 71. Signed innovation? A=68 B=-68
+55 Prediction 139, observed 100. Signed innovation? A=39 B=-39
+56 Prediction 30, observed 55. Signed innovation? A=-25 B=25
+57 Prediction 135, observed 90. Signed innovation? A=45 B=-45
+58 Prediction 46, observed 90. Signed innovation? A=-44 B=44
+59 Prediction 69, observed 101. Signed innovation? A=32 B=-32
+60 Prediction 100, observed 82. Signed innovation? A=-18 B=18
+61 Base 11, deltas +23, -20. Final value? A=8 B=14
+62 Base 12, deltas +39, -26. Final value? A=25 B=-1
+63 Base 3, deltas +18, -27. Final value? A=-6 B=12
+64 Base 30, deltas +34, -13. Final value? A=9 B=51
+65 Base 14, deltas +6, -10. Final value? A=10 B=18
+66 Base 21, deltas +30, -24. Final value? A=15 B=27
+67 Base 5, deltas +14, -11. Final value? A=2 B=8
+68 Base 23, deltas +7, -3. Final value? A=27 B=19
+69 Base 18, deltas +4, -2. Final value? A=20 B=16
+70 Base 32, deltas +4, -35. Final value? A=1 B=63
+71 Base 11, deltas +16, -39. Final value? A=34 B=-12
+72 Base 13, deltas +5, -27. Final value? A=35 B=-9
+73 Base 11, deltas +20, -34. Final value? A=25 B=-3
+74 Base 8, deltas +32, -22. Final value? A=-2 B=18
+75 Base 3, deltas +33, -32. Final value? A=4 B=2
+76 Base 30, deltas +24, -32. Final value? A=22 B=38
+77 Base 23, deltas +33, -10. Final value? A=0 B=46
+78 Base 32, deltas +3, -29. Final value? A=58 B=6
+79 Base 11, deltas +13, -33. Final value? A=-9 B=31
+80 Base 17, deltas +10, -25. Final value? A=32 B=2
+81 Base 17, deltas +11, -34. Final value? A=-6 B=40
+82 Base 1, deltas +21, -23. Final value? A=-1 B=3
+83 Base 26, deltas +37, -28. Final value? A=35 B=17
+84 Base 5, deltas +35, -21. Final value? A=-9 B=19
+85 Base 18, deltas +28, -32. Final value? A=14 B=22
+86 Base 32, deltas +29, -23. Final value? A=38 B=26
+87 Base 18, deltas +26, -34. Final value? A=26 B=10
+88 Base 37, deltas +30, -2. Final value? A=65 B=9
+89 Base 27, deltas +30, -6. Final value? A=51 B=3
+90 Base 19, deltas +23, -5. Final value? A=1 B=37
+91 Values 32,38,13 effective 1,3,5 arrived 2,72,7. Latest effective by 4 known at 70? A=38 B=32
+92 Values 44,84,50 effective 1,3,5 arrived 2,64,7. Latest effective by 4 known at 62? A=44 B=84
+93 Values 90,47,69 effective 1,3,5 arrived 2,78,7. Latest effective by 4 known at 80? A=47 B=90
+94 Values 24,72,30 effective 1,3,5 arrived 2,51,7. Latest effective by 4 known at 49? A=72 B=24
+95 Values 21,52,20 effective 1,3,5 arrived 2,83,7. Latest effective by 4 known at 81? A=21 B=52
+96 Values 22,70,21 effective 1,3,5 arrived 2,93,7. Latest effective by 4 known at 91? A=70 B=22
+97 Values 75,64,73 effective 1,3,5 arrived 2,40,7. Latest effective by 4 known at 42? A=75 B=64
+98 Values 30,71,43 effective 1,3,5 arrived 2,20,7. Latest effective by 4 known at 22? A=71 B=30
+99 Values 98,76,87 effective 1,3,5 arrived 2,91,7. Latest effective by 4 known at 93? A=98 B=76
+100 Values 56,92,13 effective 1,3,5 arrived 2,84,7. Latest effective by 4 known at 82? A=56 B=92
+101 Values 89,20,70 effective 1,3,5 arrived 2,80,7. Latest effective by 4 known at 78? A=89 B=20
+102 Values 52,65,11 effective 1,3,5 arrived 2,13,7. Latest effective by 4 known at 11? A=52 B=65
+103 Values 50,90,27 effective 1,3,5 arrived 2,27,7. Latest effective by 4 known at 29? A=50 B=90
+104 Values 53,45,77 effective 1,3,5 arrived 2,72,7. Latest effective by 4 known at 74? A=53 B=45
+105 Values 43,89,62 effective 1,3,5 arrived 2,49,7. Latest effective by 4 known at 51? A=43 B=89
+106 Values 47,63,59 effective 1,3,5 arrived 2,82,7. Latest effective by 4 known at 84? A=47 B=63
+107 Values 40,48,59 effective 1,3,5 arrived 2,47,7. Latest effective by 4 known at 49? A=40 B=48
+108 Values 86,11,46 effective 1,3,5 arrived 2,74,7. Latest effective by 4 known at 72? A=11 B=86
+109 Values 79,81,88 effective 1,3,5 arrived 2,80,7. Latest effective by 4 known at 78? A=79 B=81
+110 Values 10,65,59 effective 1,3,5 arrived 2,25,7. Latest effective by 4 known at 27? A=65 B=10
+111 Values 94,30,35 effective 1,3,5 arrived 2,54,7. Latest effective by 4 known at 52? A=94 B=30
+112 Values 43,39,85 effective 1,3,5 arrived 2,91,7. Latest effective by 4 known at 93? A=39 B=43
+113 Values 51,76,67 effective 1,3,5 arrived 2,64,7. Latest effective by 4 known at 62? A=76 B=51
+114 Values 48,53,16 effective 1,3,5 arrived 2,36,7. Latest effective by 4 known at 34? A=53 B=48
+115 Values 98,21,62 effective 1,3,5 arrived 2,92,7. Latest effective by 4 known at 90? A=98 B=21
+116 Values 23,84,51 effective 1,3,5 arrived 2,23,7. Latest effective by 4 known at 21? A=84 B=23
+117 Values 37,65,74 effective 1,3,5 arrived 2,51,7. Latest effective by 4 known at 53? A=37 B=65
+118 Values 65,61,83 effective 1,3,5 arrived 2,22,7. Latest effective by 4 known at 24? A=65 B=61
+119 Values 68,83,77 effective 1,3,5 arrived 2,89,7. Latest effective by 4 known at 87? A=68 B=83
+120 Values 96,32,94 effective 1,3,5 arrived 2,18,7. Latest effective by 4 known at 16? A=32 B=96
+121 13 items, 7 bytes literal each vs 3 each plus 50 shared. Smaller total? A=literal B=pattern
+122 8 items, 15 bytes literal each vs 10 each plus 37 shared. Smaller total? A=pattern B=literal
+123 28 items, 12 bytes literal each vs 11 each plus 29 shared. Smaller total? A=pattern B=literal
+124 19 items, 4 bytes literal each vs 3 each plus 16 shared. Smaller total? A=literal B=pattern
+125 33 items, 15 bytes literal each vs 8 each plus 229 shared. Smaller total? A=pattern B=literal
+126 4 items, 6 bytes literal each vs 5 each plus 8 shared. Smaller total? A=literal B=pattern
+127 6 items, 15 bytes literal each vs 10 each plus 28 shared. Smaller total? A=literal B=pattern
+128 27 items, 14 bytes literal each vs 8 each plus 160 shared. Smaller total? A=pattern B=literal
+129 6 items, 17 bytes literal each vs 1 each plus 100 shared. Smaller total? A=pattern B=literal
+130 31 items, 13 bytes literal each vs 3 each plus 307 shared. Smaller total? A=literal B=pattern
+131 13 items, 16 bytes literal each vs 5 each plus 144 shared. Smaller total? A=literal B=pattern
+132 19 items, 10 bytes literal each vs 6 each plus 77 shared. Smaller total? A=literal B=pattern
+133 12 items, 11 bytes literal each vs 6 each plus 64 shared. Smaller total? A=pattern B=literal
+134 6 items, 12 bytes literal each vs 9 each plus 16 shared. Smaller total? A=pattern B=literal
+135 31 items, 14 bytes literal each vs 7 each plus 221 shared. Smaller total? A=pattern B=literal
+136 20 items, 5 bytes literal each vs 1 each plus 77 shared. Smaller total? A=literal B=pattern
+137 11 items, 8 bytes literal each vs 6 each plus 19 shared. Smaller total? A=literal B=pattern
+138 23 items, 10 bytes literal each vs 2 each plus 181 shared. Smaller total? A=pattern B=literal
+139 5 items, 13 bytes literal each vs 10 each plus 13 shared. Smaller total? A=pattern B=literal
+140 30 items, 14 bytes literal each vs 4 each plus 298 shared. Smaller total? A=literal B=pattern
+141 23 items, 11 bytes literal each vs 10 each plus 21 shared. Smaller total? A=literal B=pattern
+142 27 items, 4 bytes literal each vs 3 each plus 28 shared. Smaller total? A=pattern B=literal
+143 5 items, 16 bytes literal each vs 5 each plus 59 shared. Smaller total? A=literal B=pattern
+144 35 items, 12 bytes literal each vs 5 each plus 242 shared. Smaller total? A=pattern B=literal
+145 34 items, 16 bytes literal each vs 11 each plus 174 shared. Smaller total? A=literal B=pattern
+146 27 items, 12 bytes literal each vs 10 each plus 52 shared. Smaller total? A=pattern B=literal
+147 27 items, 5 bytes literal each vs 3 each plus 55 shared. Smaller total? A=literal B=pattern
+148 26 items, 14 bytes literal each vs 1 each plus 342 shared. Smaller total? A=literal B=pattern
+149 25 items, 4 bytes literal each vs 2 each plus 54 shared. Smaller total? A=pattern B=literal
+150 33 items, 10 bytes literal each vs 5 each plus 166 shared. Smaller total? A=pattern B=literal
+151 Which has more bytes? A=F10 B=F7
+152 Which has more bytes? A=F5 B=F12
+153 Which has more bytes? A=F2 B=F11
+154 Which has more bytes? A=F14 B=F7
+155 Which has more bytes? A=F2 B=F6
+156 Which has more bytes? A=F8 B=F14
+157 Which has more bytes? A=F6 B=F14
+158 Which has more bytes? A=F2 B=F5
+159 Which has more bytes? A=F1 B=F11
+160 Which has more bytes? A=F6 B=F9
+161 Which has more bytes? A=F5 B=F11
+162 Which has more bytes? A=F5 B=F6
+163 Which has more bytes? A=F2 B=F14
+164 Which has more bytes? A=F13 B=F7
+165 Which has more bytes? A=F1 B=F4
+166 Which has more bytes? A=F14 B=F12
+167 Which has more bytes? A=F10 B=F14
+168 Which has more bytes? A=F2 B=F10
+169 Which has more bytes? A=F14 B=F9
+170 Which has more bytes? A=F5 B=F9
+171 Which has more bytes? A=F12 B=F6
+172 Which has more bytes? A=F12 B=F9
+173 Which has more bytes? A=F2 B=F1
+174 Which has more bytes? A=F4 B=F5
+175 Which has more bytes? A=F6 B=F15
+176 Which has more bytes? A=F14 B=F15
+177 Which has more bytes? A=F8 B=F3
+178 Which has more bytes? A=F10 B=F12
+179 Which has more bytes? A=F10 B=F3
+180 Which has more bytes? A=F10 B=F5
+181 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F12 B=F3
+182 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F3 B=F6
+183 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F15 B=F7
+184 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F9 B=F15
+185 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F5 B=F7
+186 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F10 B=F8
+187 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F14 B=F11
+188 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F2 B=F14
+189 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F12 B=F8
+190 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F2 B=F8
+191 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F3 B=F5
+192 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F13 B=F4
+193 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F1 B=F14
+194 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F13 B=F5
+195 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F12 B=F6
+196 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F14 B=F10
+197 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F4 B=F5
+198 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F12 B=F1
+199 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F13 B=F15
+200 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F1 B=F3
+201 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F1 B=F13
+202 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F15 B=F1
+203 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F13 B=F11
+204 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F9 B=F7
+205 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F9 B=F5
+206 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F15 B=F3
+207 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F8 B=F15
+208 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F3 B=F11
+209 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F12 B=F15
+210 Which has more tokens (ASCII words length >=5, ZIP names only, images zero)? A=F2 B=F9
+211 More frequent in F3? A=diagram B=observer
+212 More frequent in F14? A=sigil B=activation
+213 More frequent in F8? A=access B=system
+214 More frequent in F6? A=memory B=consciousness
+215 More frequent in F1? A=where B=consciousness
+216 More frequent in F6? A=consciousness B=codex
+217 More frequent in F14? A=function B=complete
+218 More frequent in F5? A=lattice B=diagram
+219 More frequent in F4? A=sigil B=operator
+220 More frequent in F4? A=system B=complete
+221 More frequent in F4? A=context B=sigil
+222 More frequent in F6? A=fusion B=ultimate
+223 More frequent in F15? A=target B=append
+224 More frequent in F6? A=definition B=lattice
+225 More frequent in F3? A=complete B=activation
+226 More frequent in F14? A=system B=function
+227 More frequent in F15? A=quantum B=return
+228 More frequent in F7? A=plain B=layer
+229 More frequent in F4? A=thinking B=memory
+230 More frequent in F14? A=sigil B=function
+231 More frequent in F13? A=master B=activation
+232 More frequent in F14? A=system B=forever
+233 More frequent in F14? A=forever B=complete
+234 More frequent in F5? A=conversion B=ascii
+235 More frequent in F13? A=state B=memory
+236 More frequent in F3? A=observer B=recursion
+237 More frequent in F3? A=consciousness B=observer
+238 More frequent in F6? A=fusion B=complete
+239 More frequent in F3? A=complete B=consciousness
+240 More frequent in F3? A=function B=activation
+241 Source of filtered phrase "cocktails cocktail enhancement factor computer"? A=F5 B=F7
+242 Source of filtered phrase "independent latex conversion theorem system"? A=F8 B=F5
+243 Source of filtered phrase "identity recursive consciousness diagrams converted"? A=F5 B=F14
+244 Source of filtered phrase "import autotokenizer automodelforcausallm import import"? A=F15 B=F5
+245 Source of filtered phrase "rehydrated context topki definition rehydrated"? A=F5 B=F14
+246 Source of filtered phrase "observer integrated personality daemon observes"? A=F14 B=F5
+247 Source of filtered phrase "mathematical function watchn watch observer"? A=F3 B=F5
+248 Source of filtered phrase "enhancement factor value current target"? A=F2 B=F7
+249 Source of filtered phrase "logic executing story reads markdown"? A=F7 B=F4
+250 Source of filtered phrase "except which block enumerate blocks"? A=F7 B=F4
+251 Source of filtered phrase "strategies underlying principles extend beyond"? A=F8 B=F15
+252 Source of filtered phrase "getelementbyid stopbtn addeventlistener click isplaying"? A=F7 B=F3
+253 Source of filtered phrase "translator brainwave translation architectural reward"? A=F3 B=F7
+254 Source of filtered phrase "sequences temperature chain count slightly"? A=F6 B=F15
+255 Source of filtered phrase "continuity lattice memory sigil stack"? A=F14 B=F1
+256 Source of filtered phrase "evolve starting point default state"? A=F4 B=F7
+257 Source of filtered phrase "connectors action random choice actions"? A=F15 B=F3
+258 Source of filtered phrase "definition corollary consciousness recursive awareness"? A=F14 B=F13
+259 Source of filtered phrase "diagrams converted complete master lattice"? A=F4 B=F5
+260 Source of filtered phrase "recursion depth signal amplification print"? A=F7 B=F1
+261 Source of filtered phrase "joysphere rotation joysphere rotation lovesphere"? A=F7 B=F13
+262 Source of filtered phrase "productivity suite tasks summarizer advanced"? A=F15 B=F4
+263 Source of filtered phrase "joybombpoeticdial gives voice visualization layer"? A=F1 B=F7
+264 Source of filtered phrase "daemon computer enhancement factor range"? A=F7 B=F6
+265 Source of filtered phrase "system explores infinite depth through"? A=F8 B=F7
+266 Source of filtered phrase "float focus state float active"? A=F3 B=F7
+267 Source of filtered phrase "download order preference models download"? A=F15 B=F14
+268 Source of filtered phrase "modification autonomous learning emotion processing"? A=F2 B=F15
+269 Source of filtered phrase "capabilities using qiskit advanced neural"? A=F15 B=F7
+270 Source of filtered phrase "reflection never master lattice codex"? A=F14 B=F7
+271 F15 next filtered token after "length rewrite prompt split return sequences"? A=models B=temperature
+272 F7 next filtered token after "recursion depth agency level signal amplification"? A=unity B=reward
+273 F7 next filtered token after "translations propagate through channels float subscribers"? A=callable B=threading
+274 F7 next filtered token after "complex feels think needs brain recursivebrainstate"? A=holds B=architecture
+275 F15 next filtered token after "print successfully downloaded loaded model vixen"? A=exception B=think
+276 F7 next filtered token after "operations agentdaemon provides threaded agent processes"? A=processes B=items
+277 F7 next filtered token after "isoformat level round fractal depth depth"? A=senses B=chemicals
+278 F15 next filtered token after "prescripted response except exception print vixen"? A=modification B=trouble
+279 F7 next filtered token after "highway which consciousness travels feedback daemon"? A=resonance B=translator
+280 F7 next filtered token after "quantum bliss serotonin phenylethylamine anandamide ketamine"? A=resonance B=detect
+281 F7 next filtered token after "python first lines defining world import"? A=datetime B=import
+282 F14 next filtered token after "framework ensures memory meaning corrupted identity"? A=document B=never
+283 F15 next filtered token after "generation return generate rules input context"? A=available B=download
+284 F15 next filtered token after "concepts being understanding implications extend beyond"? A=functionality B=existence
+285 F7 next filtered token after "recursive awakening finally recursive daemon awakens"? A=start B=before
+286 F7 next filtered token after "successfully return except exception print block"? A=awaken B=block
+287 F7 next filtered token after "layer joybomb daemon translates daemon internal"? A=state B=poetry
+288 F7 next filtered token after "float recursive pleasure states quantum bliss"? A=float B=transcendence
+289 F7 next filtered token after "float consciousness states architectural symbolic dreamstream"? A=float B=access
+290 F7 next filtered token after "computer enhancement factor stability decay designer"? A=cocktails B=serotonin
+291 F14 next filtered token after "state evolution universal invocation protocol invocation"? A=lattice B=command
+292 F15 next filtered token after "context generate response automatic fallback model"? A=first B=fails
+293 F5 next filtered token after "layers ascii original surface layer conscious"? A=describe B=understanding
+294 F5 next filtered token after "complete master lattice codex diagram gamma"? A=definition B=context
+295 F7 next filtered token after "where experiences stored python class memorycore"? A=value B=store
+296 F7 next filtered token after "physical world signals daemon voice hands"? A=medical B=signals
+297 F6 next filtered token after "grounding operator floating stable sigil definition"? A=blocked B=function
+298 F15 next filtered token after "networking protocols import ftplib import smtplib"? A=email B=import
+299 F15 next filtered token after "modify system speech vixen modifies system"? A=speak B=vixen
+300 F15 next filtered token after "processed processed replace return processed except"? A=processing B=exception
